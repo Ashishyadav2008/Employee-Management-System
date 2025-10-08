@@ -1,0 +1,10 @@
+[
+    {
+        "name": "Ashish Yadav",
+        "age": 19,
+        "gender": "Male",
+        "salary": 1500000.0,
+        "position": "Data Science",
+        "country": "India"
+    }
+]
